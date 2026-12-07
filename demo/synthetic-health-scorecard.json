@@ -1,0 +1,62 @@
+{
+  "notice": "SYNTHETIC DEMONSTRATION DATA",
+  "data_classification": "synthetic",
+  "source": "fictional demonstration",
+  "contains_real_endpoint_data": false,
+  "categories": [
+    {
+      "name": "Hardware health",
+      "points": 9,
+      "reason": "One fan sensor missing"
+    },
+    {
+      "name": "CPU capability",
+      "points": 8,
+      "reason": "Build queue spikes across simultaneous jobs"
+    },
+    {
+      "name": "Memory capability",
+      "points": 5,
+      "reason": "Memory budget exceeded during simulated build"
+    },
+    {
+      "name": "Storage health",
+      "points": null,
+      "reason": "No reliability provider result"
+    },
+    {
+      "name": "Windows operating system health",
+      "points": 9,
+      "reason": "One maintenance cycle deferred"
+    },
+    {
+      "name": "Cybersecurity",
+      "points": 8,
+      "reason": "Protection status available, policy review incomplete"
+    },
+    {
+      "name": "Privacy protection",
+      "points": 9,
+      "reason": "One optional permission awaits owner review"
+    },
+    {
+      "name": "Software optimization",
+      "points": 7,
+      "reason": "Two overlapping rendering queues"
+    },
+    {
+      "name": "Backup readiness",
+      "points": 10,
+      "reason": "Isolated restore rehearsal successful in scenario"
+    },
+    {
+      "name": "AI and development readiness",
+      "points": 5,
+      "reason": "Shared graphics and memory budget constrain inference"
+    }
+  ],
+  "earned": 70,
+  "assessedMaximum": 90,
+  "coveragePercent": 90,
+  "normalizedPercent": 77.8
+}

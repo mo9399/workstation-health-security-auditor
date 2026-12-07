@@ -1,0 +1,4 @@
+"Classification","Fictional application","Purpose","Startup","Disposition","Rationale"
+"SYNTHETIC DEMONSTRATION DATA","Mossframe Studio","Render authoring","Manual","Keep","Build dependency"
+"SYNTHETIC DEMONSTRATION DATA","Mossframe Preview Helper","Preview cache","Automatic","Review startup","Can warm cache on demand"
+"SYNTHETIC DEMONSTRATION DATA","Folio Queue","Build orchestration","Automatic","Keep","Owns scheduled builds"

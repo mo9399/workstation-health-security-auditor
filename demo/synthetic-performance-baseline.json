@@ -1,0 +1,33 @@
+{
+  "notice": "SYNTHETIC DEMONSTRATION DATA",
+  "data_classification": "synthetic",
+  "source": "fictional demonstration",
+  "contains_real_endpoint_data": false,
+  "scenario": "Concurrent render and build; invented 15-second intervals",
+  "capacityGiB": 24,
+  "volumeGiB": 750,
+  "usedDiskGiB": 450,
+  "samples": [
+    {
+      "second": 0,
+      "cpuPercent": 38,
+      "usedMemoryGiB": 17
+    },
+    {
+      "second": 15,
+      "cpuPercent": 66,
+      "usedMemoryGiB": 20
+    },
+    {
+      "second": 30,
+      "cpuPercent": 82,
+      "usedMemoryGiB": 22
+    }
+  ],
+  "comparison": {
+    "metric": "Peak memory GiB",
+    "before": 22,
+    "after": 18,
+    "assumption": "Preview rendering deferred until build completion; both values illustrative"
+  }
+}

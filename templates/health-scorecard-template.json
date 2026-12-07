@@ -1,0 +1,58 @@
+{
+  "classification": "blank template",
+  "categories": [
+    {
+      "category": "Hardware health",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "CPU capability",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "Memory capability",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "Storage health",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "Windows operating system health",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "Cybersecurity",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "Privacy protection",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "Software optimization",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "Backup readiness",
+      "points": null,
+      "evidence": null
+    },
+    {
+      "category": "AI and development readiness",
+      "points": null,
+      "evidence": null
+    }
+  ],
+  "earned": null,
+  "assessedMaximum": 0,
+  "normalizedPercent": null
+}
